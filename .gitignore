@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+# datos y resultados locales
+data/
+capturas/
+resultados*/
+error.log
+.DS_Store
